@@ -2,8 +2,6 @@
 
 **A mathematical and computational investigation of strategic competition in monopoly and oligopoly markets.**
 
----
-
 ## Overview
 
 This project examines strategic interactions among firms in monopoly and oligopoly markets through mathematical modelling and game-theoretic analysis. It focuses on two classical models of oligopolistic competition: Cournot quantity competition and Bertrand price competition.
@@ -57,15 +55,15 @@ $$
 The resulting monopoly equilibrium is:
 
 $$
-Q_M^*=\frac{a-c}{2b}
+Q_{M}^{*}=\frac{a-c}{2b}
 $$
 
 $$
-P_M^*=\frac{a+c}{2}
+P_{M}^{*}=\frac{a+c}{2}
 $$
 
 $$
-\pi_M^*=\frac{(a-c)^2}{4b}
+\pi_{M}^{*}=\frac{(a-c)^2}{4b}
 $$
 
 ### 2. Cournot Competition
@@ -73,7 +71,7 @@ $$
 Consider $n$ firms producing a homogeneous product, with total market output:
 
 $$
-Q=\sum_{i=1}^{n}q_i
+Q=\sum_{i=1}^{n}q_{i}
 $$
 
 Under linear inverse demand and identical constant marginal costs:
@@ -89,13 +87,13 @@ where $a>c$, $b>0$, and $c$ represents constant marginal cost.
 Firm $i$'s profit function is:
 
 $$
-\pi_i=(P(Q)-c)q_i
+\pi_{i}=(P(Q)-c)q_{i}
 $$
 
 Substituting the inverse demand function:
 
 $$
-\pi_i=(a-bQ-c)q_i
+\pi_{i}=(a-bQ-c)q_{i}
 $$
 
 **First-Order Condition**
@@ -103,14 +101,14 @@ $$
 Differentiating with respect to firm $i$'s own output:
 
 $$
-\frac{\partial\pi_i}{\partial q_i}
-=a-c-2bq_i-b\sum_{j\ne i}q_j
+\frac{\partial\pi_{i}}{\partial q_{i}}
+=a-c-2bq_{i}-b\sum_{j\ne i}q_{j}
 $$
 
 Setting the first-order condition equal to zero:
 
 $$
-a-c-2bq_i-b\sum_{j\ne i}q_j=0
+a-c-2bq_{i}-b\sum_{j\ne i}q_{j}=0
 $$
 
 **Best-Response Function**
@@ -118,8 +116,8 @@ $$
 Rearranging gives:
 
 $$
-BR_i(q_{-i})=
-\max\left(0,\frac{a-c-b\sum_{j\ne i}q_j}{2b}\right)
+BR_{i}(q_{-i})=
+\max\left(0,\frac{a-c-b\sum_{j\ne i}q_{j}}{2b}\right)
 $$
 
 where $q_{-i}$ represents the output choices of all firms other than firm $i$.
@@ -129,37 +127,37 @@ where $q_{-i}$ represents the output choices of all firms other than firm $i$.
 For a symmetric equilibrium, all firms produce identical quantities:
 
 $$
-q_1^*=q_2^*=\cdots=q_n^*=q^*
+q_{1}^{*}=q_{2}^{*}=\cdots=q_{n}^{*}=q^{*}
 $$
 
 Substituting into the first-order condition:
 
 $$
-a-c-b(n+1)q^*=0
+a-c-b(n+1)q^{*}=0
 $$
 
 Therefore, the equilibrium output per firm is:
 
 $$
-q^*=\frac{a-c}{b(n+1)}
+q^{*}=\frac{a-c}{b(n+1)}
 $$
 
 **Aggregate Equilibrium Output**
 
 $$
-Q_C^*=\frac{n(a-c)}{b(n+1)}
+Q_{C}^{*}=\frac{n(a-c)}{b(n+1)}
 $$
 
 **Equilibrium Market Price**
 
 $$
-P_C^*=\frac{a+nc}{n+1}
+P_{C}^{*}=\frac{a+nc}{n+1}
 $$
 
 **Second-Order Condition**
 
 $$
-\frac{\partial^2\pi_i}{\partial q_i^2}=-2b<0
+\frac{\partial^{2}\pi_{i}}{\partial q_{i}^{2}}=-2b<0
 $$
 
 This establishes strict concavity of each firm's profit function in its own output and confirms that the first-order condition characterises its unique optimal response.
@@ -169,12 +167,12 @@ This establishes strict concavity of each firm's profit function in its own outp
 The effect of the number of firms on equilibrium price and aggregate output can be examined by differentiation:
 
 $$
-\frac{\partial P_C^*}{\partial n}
+\frac{\partial P_{C}^{*}}{\partial n}
 =-\frac{a-c}{(n+1)^2}<0
 $$
 
 $$
-\frac{\partial Q_C^*}{\partial n}
+\frac{\partial Q_{C}^{*}}{\partial n}
 =\frac{a-c}{b(n+1)^2}>0
 $$
 
@@ -183,11 +181,11 @@ Thus, an increase in the number of firms reduces the equilibrium market price an
 Furthermore:
 
 $$
-\lim_{n\to\infty}P_C^*=c
+\lim_{n\to\infty}P_{C}^{*}=c
 $$
 
 $$
-\lim_{n\to\infty}Q_C^*=\frac{a-c}{b}
+\lim_{n\to\infty}Q_{C}^{*}=\frac{a-c}{b}
 $$
 
 ### 3. Bertrand Competition
@@ -197,27 +195,27 @@ Consider two firms competing through prices in a homogeneous-product market, wit
 Firm $i$'s profit function is:
 
 $$
-\pi_i=(p_i-c)D_i(p_i,p_j)
+\pi_{i}=(p_{i}-c)D_{i}(p_{i},p_{j})
 $$
 
-where $D_i(p_i,p_j)$ represents the demand facing firm $i$ as a function of its own price and its rival's price.
+where $D_{i}(p_{i},p_{j})$ represents the demand facing firm $i$ as a function of its own price and its rival's price.
 
 Under the standard Bertrand assumptions, including homogeneous products, simultaneous price setting and sufficient capacity to serve market demand, the Nash equilibrium is:
 
 $$
-p_1^*=p_2^*=c
+p_{1}^{*}=p_{2}^{*}=c
 $$
 
 Consequently:
 
 $$
-P_B^*=MC=c
+P_{B}^{*}=MC=c
 $$
 
 and:
 
 $$
-\pi_1^*=\pi_2^*=0
+\pi_{1}^{*}=\pi_{2}^{*}=0
 $$
 
 When a firm charges above marginal cost, its rival has an incentive to undercut that price and attract demand. This competitive incentive drives the equilibrium price towards marginal cost.
@@ -237,13 +235,13 @@ Under the same linear demand and cost assumptions, the equilibrium outcomes can 
 For $n>1$ and $a>c$:
 
 $$
-P_B^*<P_C^*<P_M^*
+P_{B}^{*}<P_{C}^{*}<P_{M}^{*}
 $$
 
 and:
 
 $$
-Q_B^*>Q_C^*>Q_M^*
+Q_{B}^{*}>Q_{C}^{*}>Q_{M}^{*}
 $$
 
 The results demonstrate how the strategic variable chosen by firms influences market equilibrium.
