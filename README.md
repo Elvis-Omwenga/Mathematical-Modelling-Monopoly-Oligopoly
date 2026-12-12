@@ -1,133 +1,109 @@
-## Thesis Overview
+# Mathematical Modelling of Monopoly and Oligopoly Strategies
 
-In this thesis, I examine two classical models of competition in economics: Cournot quantity competition and Bertrand price competition. The study focuses on how firms make strategic decisions in oligopolistic markets, where the decisions of one firm influence the outcomes and decisions of its competitors.
+**A mathematical and computational investigation of strategic competition in monopoly and oligopoly markets.**
 
-I explore how firms interact through their production quantities and pricing strategies, using mathematical models to describe their behaviour. Particular attention is given to the construction and analysis of profit functions, best-response functions and Nash equilibria. These concepts provide a mathematical framework for understanding how competing firms make decisions and how equilibrium outcomes emerge from their strategic interactions.
+---
 
-The analysis considers both linear and nonlinear demand functions to investigate how different market conditions influence firms' optimal decisions and equilibrium outcomes. Through optimisation techniques and fixed-point arguments, I examine the existence and characteristics of equilibrium solutions under different competitive settings.
+## Overview
 
-A central part of the study is the comparison between Cournot and Bertrand competition. In the Cournot model, firms make simultaneous decisions about production quantities, while in the Bertrand model, firms compete by setting prices. These different strategic approaches lead to different market outcomes in terms of equilibrium prices, quantities and profits.
+This project examines strategic interactions among firms in monopoly and oligopoly markets through mathematical modelling and game-theoretic analysis. It focuses on two classical models of oligopolistic competition: Cournot quantity competition and Bertrand price competition.
 
-The thesis also investigates how changes in the number of competing firms affect market outcomes, particularly the relationship between competition, market prices and firms' profitability.
+The study develops mathematical representations of firms' strategic decisions using profit functions, optimisation techniques, best-response functions and Nash equilibrium analysis. It investigates how different demand structures and the number of competing firms influence equilibrium prices, production quantities and profitability.
 
-Overall, the study provides a mathematical examination of strategic interaction in monopoly and oligopoly markets, demonstrating how game-theoretic reasoning, optimisation and equilibrium analysis can be used to understand competition and market behaviour.
+The analysis also considers the relationship between monopoly and oligopoly outcomes, highlighting the implications of alternative competitive strategies for market behaviour.
 
-## 1. Monopoly
+## Research Objectives
 
-Consider a monopolist facing the inverse demand function:
+The main objectives of this study are to:
 
-$$
-P(Q)=a-bQ,\qquad a,b>0
-$$
+- Formulate mathematical models of monopoly and oligopoly competition.
+- Derive and analyse firms' profit functions and optimal strategies.
+- Characterise best-response functions and Nash equilibria.
+- Examine equilibrium existence using optimisation and fixed-point arguments.
+- Investigate the effects of linear and nonlinear demand functions.
+- Analyse how the number of competing firms influences market outcomes.
+- Compare quantity competition (Cournot) with price competition (Bertrand).
 
-with constant marginal cost $c$.
+## Mathematical Framework
 
-The firm's profit function is:
+### 1. Monopoly
 
-$$
-\pi(Q)=(P(Q)-c)Q
-$$
-
-Substituting the inverse demand function:
-
-$$
-\pi(Q)=(a-bQ-c)Q
-$$
-
-The first-order condition for profit maximisation is:
+Consider a monopolist facing linear inverse demand:
 
 $$
-\frac{d\pi}{dQ}=a-c-2bQ=0
+P(Q)=a-bQ,\qquad a,b>0,\quad a>c
 $$
 
-Therefore, the optimal monopoly output is:
+where $c$ is constant marginal cost.
+
+The profit-maximisation problem is:
 
 $$
-\boxed{Q_M^*=\frac{a-c}{2b}}
+\max_{Q\geq 0}\ \pi(Q)=(a-bQ-c)Q
 $$
 
-The corresponding monopoly price is:
+The resulting equilibrium is:
 
 $$
-\boxed{P_M^*=\frac{a+c}{2}}
+Q_M^*=\frac{a-c}{2b}
 $$
 
-The maximum profit is:
-
 $$
-\boxed{\pi_M^*=\frac{(a-c)^2}{4b}}
+P_M^*=\frac{a+c}{2}
 $$
 
-## 2. Cournot Competition
+$$
+\pi_M^*=\frac{(a-c)^2}{4b}
+$$
 
-Consider an oligopoly consisting of $n$ firms producing a homogeneous product. Total market output is:
+### 2. Cournot Competition
+
+Consider $n$ firms producing a homogeneous product, with total output:
 
 $$
 Q=\sum_{i=1}^{n}q_i
 $$
 
-The inverse demand function is:
+Under linear inverse demand and identical constant marginal costs:
 
 $$
 P(Q)=a-bQ
 $$
 
-Assuming constant marginal cost $c$, firm $i$'s profit function is:
+Firm $i$ maximises:
 
 $$
 \pi_i=(a-bQ-c)q_i
 $$
 
-The first-order condition is:
+Its best-response function is:
 
 $$
-\frac{\partial\pi_i}{\partial q_i}
-=a-c-2bq_i-b\sum_{j\neq i}q_j=0
+BR_i(q_{-i})=
+\max\left\{
+0,\frac{a-c-b\sum_{j\neq i}q_j}{2b}
+\right\}
 $$
 
-The resulting best-response function is:
+For a symmetric Nash equilibrium:
 
 $$
-\boxed{
-q_i^*=\frac{a-c-b\sum_{j\neq i}q_j}{2b}
-}
+q_i^*=\frac{a-c}{b(n+1)}
 $$
 
-For a symmetric equilibrium, where all firms produce the same quantity:
+Aggregate output and equilibrium price are:
 
 $$
-q_1^*=q_2^*=\cdots=q_n^*=q^*
+Q_C^*=\frac{n(a-c)}{b(n+1)}
 $$
 
-The equilibrium output per firm is:
-
 $$
-\boxed{q^*=\frac{a-c}{b(n+1)}}
+P_C^*=\frac{a+nc}{n+1}
 $$
 
-Aggregate equilibrium output:
+### 3. Bertrand Competition
 
-$$
-\boxed{Q^*=\frac{n(a-c)}{b(n+1)}}
-$$
-
-Equilibrium market price:
-
-$$
-\boxed{P^*=\frac{a+nc}{n+1}}
-$$
-
-Hence, for $a>c$:
-
-$$
-\boxed{P^*>c}
-$$
-
-## 3. Bertrand Competition
-
-Consider two firms competing through prices in a homogeneous-product market.
-
-Assume identical constant marginal costs $c$, no capacity constraints and profit-maximising firms.
+Consider two firms competing through prices in a homogeneous-product market, with identical constant marginal costs and no capacity constraints.
 
 Firm $i$'s profit function is:
 
@@ -135,24 +111,118 @@ $$
 \pi_i=(p_i-c)D_i(p_i,p_j)
 $$
 
-where $D_i$ denotes the demand allocated to firm $i$.
-
-Under the standard Bertrand assumptions, firms have an incentive to undercut a rival charging a price above marginal cost.
-
-The Nash equilibrium is:
+Under the standard Bertrand assumptions, the Nash equilibrium is:
 
 $$
-\boxed{p_1^*=p_2^*=c}
+p_1^*=p_2^*=c
 $$
 
-Therefore:
+Consequently:
 
 $$
-\boxed{P_B^*=MC}
+P_B^*=MC=c
 $$
 
-Equilibrium economic profits are:
+and:
 
 $$
-\boxed{\pi_1^*=\pi_2^*=0}
+\pi_1^*=\pi_2^*=0
 $$
+
+This result illustrates the Bertrand paradox, in which price competition between two firms can produce the competitive pricing outcome.
+
+## Comparative Analysis
+
+Under the same linear demand and cost assumptions, the equilibrium outcomes can be summarised as follows:
+
+| Market structure | Equilibrium price | Aggregate output |
+|---|---|---|
+| Monopoly | $\frac{a+c}{2}$ | $\frac{a-c}{2b}$ |
+| Cournot ($n$ firms) | $\frac{a+nc}{n+1}$ | $\frac{n(a-c)}{b(n+1)}$ |
+| Bertrand (2 firms) | $c$ | $\frac{a-c}{b}$ |
+
+For $n>1$ and $a>c$:
+
+$$
+P_B^*<P_C^*<P_M^*
+$$
+
+and:
+
+$$
+Q_B^*>Q_C^*>Q_M^*
+$$
+
+The results demonstrate how the strategic variable chosen by firms influences market equilibrium.
+
+## Mathematical Methods
+
+The project draws on the following mathematical concepts:
+
+- Game theory and strategic interaction.
+- Mathematical optimisation and profit maximisation.
+- First-order and second-order optimality conditions.
+- Best-response correspondences and functions.
+- Nash equilibrium.
+- Fixed-point arguments.
+- Comparative statics.
+- Analysis of linear and nonlinear demand functions.
+
+## Computational Tools
+
+The computational extension of this research uses:
+
+| Tool | Application |
+|---|---|
+| Python | Numerical implementation |
+| NumPy | Numerical computations |
+| SciPy | Optimisation and numerical methods |
+| Matplotlib | Mathematical visualisation |
+| Jupyter Notebook | Reproducible experiments |
+
+## Repository Structure
+
+```text
+monopoly-oligopoly-game-theory/
+│
+├── README.md
+├── theory/
+│   ├── monopoly.md
+│   ├── cournot_competition.md
+│   └── bertrand_competition.md
+│
+├── src/
+│   ├── monopoly.py
+│   ├── cournot.py
+│   ├── bertrand.py
+│   └── comparison.py
+│
+├── notebooks/
+│   └── numerical_analysis.ipynb
+│
+├── tests/
+│   ├── test_monopoly.py
+│   ├── test_cournot.py
+│   └── test_bertrand.py
+│
+├── figures/
+└── requirements.txt
+```
+
+*The structure above represents the proposed organisation of the project.*
+
+## Research Significance
+
+This research provides a mathematical framework for understanding how firms make strategic decisions under different competitive market structures. It connects game-theoretic reasoning with optimisation and equilibrium analysis, providing a foundation for further investigation into mathematical economics and computational modelling.
+
+## References
+
+The theoretical development draws on classical contributions to monopoly theory, Cournot competition, Bertrand competition and non-cooperative game theory.
+
+Full bibliographic references should be provided in the project documentation.
+
+---
+
+**Research area:** Applied Mathematics | Mathematical Economics | Game Theory | Optimisation
+
+**Project:** Mathematical Modelling of Monopoly and Oligopoly Strategies
