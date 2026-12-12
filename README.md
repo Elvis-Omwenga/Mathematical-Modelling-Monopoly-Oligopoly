@@ -31,7 +31,7 @@ The main objectives of this study are to:
 Consider a monopolist facing linear inverse demand:
 
 $$
-P(Q)=a-bQ,\qquad a,b>0,\quad a>c
+P(Q)=a-bQ,\qquad a>c,\quad b>0
 $$
 
 where $c$ is constant marginal cost.
@@ -42,7 +42,19 @@ $$
 \max_{Q\geq 0}\ \pi(Q)=(a-bQ-c)Q
 $$
 
-The resulting equilibrium is:
+The first-order condition is:
+
+$$
+\frac{d\pi}{dQ}=a-c-2bQ=0
+$$
+
+The second-order condition is:
+
+$$
+\frac{d^2\pi}{dQ^2}=-2b<0
+$$
+
+The resulting monopoly equilibrium is:
 
 $$
 Q_M^*=\frac{a-c}{2b}
@@ -58,7 +70,7 @@ $$
 
 ### 2. Cournot Competition
 
-Consider \(n\) firms producing a homogeneous product, with total market output:
+Consider $n$ firms producing a homogeneous product, with total market output:
 
 $$
 Q=\sum_{i=1}^{n}q_i
@@ -70,11 +82,11 @@ $$
 P(Q)=a-bQ
 $$
 
-where \(a>c\), \(b>0\), and \(c\) represents constant marginal cost.
+where $a>c$, $b>0$, and $c$ represents constant marginal cost.
 
 **Profit Function**
 
-Firm \(i\)'s profit function is:
+Firm $i$'s profit function is:
 
 $$
 \pi_i=(P(Q)-c)q_i
@@ -88,17 +100,17 @@ $$
 
 **First-Order Condition**
 
-Differentiating with respect to firm \(i\)'s own output:
+Differentiating with respect to firm $i$'s own output:
 
 $$
 \frac{\partial\pi_i}{\partial q_i}
-=a-c-2bq_i-b\sum_{j\neq i}q_j
+=a-c-2bq_i-b\sum_{j\ne i}q_j
 $$
 
 Setting the first-order condition equal to zero:
 
 $$
-a-c-2bq_i-b\sum_{j\neq i}q_j=0
+a-c-2bq_i-b\sum_{j\ne i}q_j=0
 $$
 
 **Best-Response Function**
@@ -107,12 +119,10 @@ Rearranging gives:
 
 $$
 BR_i(q_{-i})=
-\max\left\{
-0,\frac{a-c-b\sum_{j\neq i}q_j}{2b}
-\right\}
+\max\left(0,\frac{a-c-b\sum_{j\ne i}q_j}{2b}\right)
 $$
 
-where \(q_{-i}\) represents the output choices of all firms other than firm \(i\).
+where $q_{-i}$ represents the output choices of all firms other than firm $i$.
 
 **Symmetric Nash Equilibrium**
 
@@ -131,19 +141,19 @@ $$
 Therefore, the equilibrium output per firm is:
 
 $$
-\boxed{q^*=\frac{a-c}{b(n+1)}}
+q^*=\frac{a-c}{b(n+1)}
 $$
 
 **Aggregate Equilibrium Output**
 
 $$
-\boxed{Q_C^*=\frac{n(a-c)}{b(n+1)}}
+Q_C^*=\frac{n(a-c)}{b(n+1)}
 $$
 
 **Equilibrium Market Price**
 
 $$
-\boxed{P_C^*=\frac{a+nc}{n+1}}
+P_C^*=\frac{a+nc}{n+1}
 $$
 
 **Second-Order Condition**
@@ -153,6 +163,32 @@ $$
 $$
 
 This establishes strict concavity of each firm's profit function in its own output and confirms that the first-order condition characterises its unique optimal response.
+
+**Comparative Statics**
+
+The effect of the number of firms on equilibrium price and aggregate output can be examined by differentiation:
+
+$$
+\frac{\partial P_C^*}{\partial n}
+=-\frac{a-c}{(n+1)^2}<0
+$$
+
+$$
+\frac{\partial Q_C^*}{\partial n}
+=\frac{a-c}{b(n+1)^2}>0
+$$
+
+Thus, an increase in the number of firms reduces the equilibrium market price and increases aggregate output.
+
+Furthermore:
+
+$$
+\lim_{n\to\infty}P_C^*=c
+$$
+
+$$
+\lim_{n\to\infty}Q_C^*=\frac{a-c}{b}
+$$
 
 ### 3. Bertrand Competition
 
@@ -164,7 +200,9 @@ $$
 \pi_i=(p_i-c)D_i(p_i,p_j)
 $$
 
-Under the standard Bertrand assumptions, the Nash equilibrium is:
+where $D_i(p_i,p_j)$ represents the demand facing firm $i$ as a function of its own price and its rival's price.
+
+Under the standard Bertrand assumptions, including homogeneous products, simultaneous price setting and sufficient capacity to serve market demand, the Nash equilibrium is:
 
 $$
 p_1^*=p_2^*=c
@@ -181,6 +219,8 @@ and:
 $$
 \pi_1^*=\pi_2^*=0
 $$
+
+When a firm charges above marginal cost, its rival has an incentive to undercut that price and attract demand. This competitive incentive drives the equilibrium price towards marginal cost.
 
 This result illustrates the Bertrand paradox, in which price competition between two firms can produce the competitive pricing outcome.
 
