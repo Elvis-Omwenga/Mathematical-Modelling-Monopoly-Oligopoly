@@ -233,37 +233,6 @@ The computational extension of this research uses:
 | Matplotlib | Mathematical visualisation |
 | Jupyter Notebook | Reproducible experiments |
 
-## Repository Structure
-
-```text
-monopoly-oligopoly-game-theory/
-│
-├── README.md
-├── theory/
-│   ├── monopoly.md
-│   ├── cournot_competition.md
-│   └── bertrand_competition.md
-│
-├── src/
-│   ├── monopoly.py
-│   ├── cournot.py
-│   ├── bertrand.py
-│   └── comparison.py
-│
-├── notebooks/
-│   └── numerical_analysis.ipynb
-│
-├── tests/
-│   ├── test_monopoly.py
-│   ├── test_cournot.py
-│   └── test_bertrand.py
-│
-├── figures/
-└── requirements.txt
-```
-
-*The structure above represents the proposed organisation of the project.*
-
 ## Research Significance
 
 This research provides a mathematical framework for understanding how firms make strategic decisions under different competitive market structures. It connects game-theoretic reasoning with optimisation and equilibrium analysis, providing a foundation for further investigation into mathematical economics and computational modelling.
