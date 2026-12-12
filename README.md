@@ -58,7 +58,7 @@ $$
 
 ### 2. Cournot Competition
 
-Consider $n$ firms producing a homogeneous product, with total output:
+Consider \(n\) firms producing a homogeneous product, with total market output:
 
 $$
 Q=\sum_{i=1}^{n}q_i
@@ -70,13 +70,40 @@ $$
 P(Q)=a-bQ
 $$
 
-Firm $i$ maximises:
+where \(a>c\), \(b>0\), and \(c\) represents constant marginal cost.
+
+**Profit Function**
+
+Firm \(i\)'s profit function is:
+
+$$
+\pi_i=(P(Q)-c)q_i
+$$
+
+Substituting the inverse demand function:
 
 $$
 \pi_i=(a-bQ-c)q_i
 $$
 
-Its best-response function is:
+**First-Order Condition**
+
+Differentiating with respect to firm \(i\)'s own output:
+
+$$
+\frac{\partial\pi_i}{\partial q_i}
+=a-c-2bq_i-b\sum_{j\neq i}q_j
+$$
+
+Setting the first-order condition equal to zero:
+
+$$
+a-c-2bq_i-b\sum_{j\neq i}q_j=0
+$$
+
+**Best-Response Function**
+
+Rearranging gives:
 
 $$
 BR_i(q_{-i})=
@@ -85,21 +112,47 @@ BR_i(q_{-i})=
 \right\}
 $$
 
-For a symmetric Nash equilibrium:
+where \(q_{-i}\) represents the output choices of all firms other than firm \(i\).
+
+**Symmetric Nash Equilibrium**
+
+For a symmetric equilibrium, all firms produce identical quantities:
 
 $$
-q_i^*=\frac{a-c}{b(n+1)}
+q_1^*=q_2^*=\cdots=q_n^*=q^*
 $$
 
-Aggregate output and equilibrium price are:
+Substituting into the first-order condition:
 
 $$
-Q_C^*=\frac{n(a-c)}{b(n+1)}
+a-c-b(n+1)q^*=0
 $$
 
+Therefore, the equilibrium output per firm is:
+
 $$
-P_C^*=\frac{a+nc}{n+1}
+\boxed{q^*=\frac{a-c}{b(n+1)}}
 $$
+
+**Aggregate Equilibrium Output**
+
+$$
+\boxed{Q_C^*=\frac{n(a-c)}{b(n+1)}}
+$$
+
+**Equilibrium Market Price**
+
+$$
+\boxed{P_C^*=\frac{a+nc}{n+1}}
+$$
+
+**Second-Order Condition**
+
+$$
+\frac{\partial^2\pi_i}{\partial q_i^2}=-2b<0
+$$
+
+This establishes strict concavity of each firm's profit function in its own output and confirms that the first-order condition characterises its unique optimal response.
 
 ### 3. Bertrand Competition
 
