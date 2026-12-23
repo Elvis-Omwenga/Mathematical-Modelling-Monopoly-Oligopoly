@@ -32,7 +32,7 @@ $$
 P(Q)=a-bQ,\qquad a>c,\quad b>0
 $$
 
-where $c$ is constant marginal cost.
+where \(c\) is constant marginal cost.
 
 The profit-maximisation problem is:
 
@@ -55,20 +55,20 @@ $$
 The resulting monopoly equilibrium is:
 
 $$
-Q_{M}^{*}=\frac{a-c}{2b}
+Q_{M}^{\ast}=\frac{a-c}{2b}
 $$
 
 $$
-P_{M}^{*}=\frac{a+c}{2}
+P_{M}^{\ast}=\frac{a+c}{2}
 $$
 
 $$
-\pi_{M}^{*}=\frac{(a-c)^{2}}{4b}
+\pi_{M}^{\ast}=\frac{(a-c)^{2}}{4b}
 $$
 
 ### 2. Cournot Competition
 
-Consider $n$ firms producing a homogeneous product, with total market output:
+Consider \(n\) firms producing a homogeneous product, with total market output:
 
 $$
 Q=\sum_{i=1}^{n}q_{i}
@@ -80,11 +80,11 @@ $$
 P(Q)=a-bQ
 $$
 
-where $a>c$, $b>0$, and $c$ represents constant marginal cost.
+where \(a>c\), \(b>0\), and \(c\) represents constant marginal cost.
 
 **Profit Function**
 
-Firm $i$'s profit function is:
+Firm \(i\)'s profit function is:
 
 $$
 \pi_{i}=(P(Q)-c)q_{i}
@@ -98,7 +98,7 @@ $$
 
 **First-Order Condition**
 
-Differentiating with respect to firm $i$'s own output:
+Differentiating with respect to firm \(i\)'s own output:
 
 $$
 \frac{\partial\pi_{i}}{\partial q_{i}}
@@ -121,38 +121,38 @@ BR_{i}(q_{-i})=
 \max\left(0,\frac{a-c-b\sum_{j\neq i}q_{j}}{2b}\right)
 $$
 
-where $q_{-i}$ represents the output choices of all firms other than firm $i$.
+where \(q_{-i}\) represents the output choices of all firms other than firm \(i\).
 
 **Symmetric Nash Equilibrium**
 
 For a symmetric equilibrium, all firms produce identical quantities:
 
 $$
-q_{1}^{*}=q_{2}^{*}=\cdots=q_{n}^{*}=q^{*}
+q_{1}^{\ast}=q_{2}^{\ast}=\cdots=q_{n}^{\ast}=q^{\ast}
 $$
 
 Substituting into the first-order condition:
 
 $$
-a-c-b(n+1)q^{*}=0
+a-c-b(n+1)q^{\ast}=0
 $$
 
 Therefore, the equilibrium output per firm is:
 
 $$
-q^{*}=\frac{a-c}{b(n+1)}
+q^{\ast}=\frac{a-c}{b(n+1)}
 $$
 
 **Aggregate Equilibrium Output**
 
 $$
-Q_{C}^{*}=\frac{n(a-c)}{b(n+1)}
+Q_{C}^{\ast}=\frac{n(a-c)}{b(n+1)}
 $$
 
 **Equilibrium Market Price**
 
 $$
-P_{C}^{*}=\frac{a+nc}{n+1}
+P_{C}^{\ast}=\frac{a+nc}{n+1}
 $$
 
 **Second-Order Condition**
@@ -168,13 +168,13 @@ This establishes strict concavity of each firm's profit function in its own outp
 The effect of the number of firms on equilibrium price and aggregate output can be examined by differentiation:
 
 $$
-\frac{\partial P_{C}^{*}}{\partial n}
+\frac{\partial P_{C}^{\ast}}{\partial n}
 =
 -\frac{a-c}{(n+1)^{2}}<0
 $$
 
 $$
-\frac{\partial Q_{C}^{*}}{\partial n}
+\frac{\partial Q_{C}^{\ast}}{\partial n}
 =
 \frac{a-c}{b(n+1)^{2}}>0
 $$
@@ -184,41 +184,41 @@ Thus, an increase in the number of firms reduces the equilibrium market price an
 Furthermore:
 
 $$
-\lim_{n\to\infty}P_{C}^{*}=c
+\lim_{n\to\infty}P_{C}^{\ast}=c
 $$
 
 $$
-\lim_{n\to\infty}Q_{C}^{*}=\frac{a-c}{b}
+\lim_{n\to\infty}Q_{C}^{\ast}=\frac{a-c}{b}
 $$
 
 ### 3. Bertrand Competition
 
 Consider two firms competing through prices in a homogeneous-product market, with identical constant marginal costs and no capacity constraints.
 
-Firm $i$'s profit function is:
+Firm \(i\)'s profit function is:
 
 $$
 \pi_{i}=(p_{i}-c)D_{i}(p_{i},p_{j})
 $$
 
-where $D_{i}(p_{i},p_{j})$ represents the demand facing firm $i$ as a function of its own price and its rival's price.
+where \(D_{i}(p_{i},p_{j})\) represents the demand facing firm \(i\) as a function of its own price and its rival's price.
 
 Under the standard Bertrand assumptions, including homogeneous products, simultaneous price setting and sufficient capacity to serve market demand, the Nash equilibrium is:
 
 $$
-p_{1}^{*}=p_{2}^{*}=c
+p_{1}^{\ast}=p_{2}^{\ast}=c
 $$
 
 Consequently:
 
 $$
-P_{B}^{*}=MC=c
+P_{B}^{\ast}=MC=c
 $$
 
 and:
 
 $$
-\pi_{1}^{*}=\pi_{2}^{*}=0
+\pi_{1}^{\ast}=\pi_{2}^{\ast}=0
 $$
 
 When a firm charges above marginal cost, its rival has an incentive to undercut that price and attract demand. This competitive incentive drives the equilibrium price towards marginal cost.
@@ -231,20 +231,20 @@ Under the same linear demand and cost assumptions, the equilibrium outcomes can 
 
 | Market Structure | Equilibrium Price | Aggregate Output |
 |---|---|---|
-| Monopoly | $\frac{a+c}{2}$ | $\frac{a-c}{2b}$ |
-| Cournot ($n$ firms) | $\frac{a+nc}{n+1}$ | $\frac{n(a-c)}{b(n+1)}$ |
-| Bertrand (2 firms) | $c$ | $\frac{a-c}{b}$ |
+| Monopoly | \(\frac{a+c}{2}\) | \(\frac{a-c}{2b}\) |
+| Cournot (\(n\) firms) | \(\frac{a+nc}{n+1}\) | \(\frac{n(a-c)}{b(n+1)}\) |
+| Bertrand (2 firms) | \(c\) | \(\frac{a-c}{b}\) |
 
-For $n>1$ and $a>c$, the equilibrium prices satisfy:
+For \(n>1\) and \(a>c\), the equilibrium prices satisfy:
 
 $$
-P_{B}^{*}<P_{C}^{*}<P_{M}^{*}
+P_{B}^{\ast}<P_{C}^{\ast}<P_{M}^{\ast}
 $$
 
 Similarly, equilibrium aggregate outputs satisfy:
 
 $$
-Q_{B}^{*}>Q_{C}^{*}>Q_{M}^{*}
+Q_{B}^{\ast}>Q_{C}^{\ast}>Q_{M}^{\ast}
 $$
 
 The results demonstrate how the strategic variable chosen by firms influences market equilibrium.
