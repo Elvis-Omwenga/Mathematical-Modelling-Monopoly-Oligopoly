@@ -1,128 +1,107 @@
 # Mathematical Modelling of Monopoly and Oligopoly Strategies
 
-**A mathematical and computational investigation of strategic competition in monopoly and oligopoly markets.**
+## Project Overview
 
-## Overview
+This research examines how businesses make decisions about the prices they charge and the quantities of products they produce when operating under different market conditions.
 
-This project examines strategic interactions among firms in monopoly and oligopoly markets through mathematical modelling and game-theoretic analysis. It focuses on two classical models of oligopolistic competition: Cournot quantity competition and Bertrand price competition.
+In some markets, a single company controls the supply of a product. In others, several companies compete for customers. The number of businesses in a market and the decisions they make can influence product prices, production levels, and company profits.
 
-The study develops mathematical representations of firms' strategic decisions using profit functions, optimisation techniques, best-response functions and Nash equilibrium analysis. It investigates how different demand structures and the number of competing firms influence equilibrium prices, production quantities and profitability.
-
-The analysis also considers the relationship between monopoly and oligopoly outcomes, highlighting the implications of alternative competitive strategies for market behaviour.
+This study uses mathematical models to investigate these differences. It focuses on three market structures: monopoly, Cournot competition, and Bertrand competition.
 
 ## Research Objectives
 
-The main objectives of this study are to:
+The main objectives of this research are to:
 
-- Formulate mathematical models of monopoly and oligopoly competition.
-- Derive and analyse firms' profit functions and optimal strategies.
-- Characterise best-response functions and Nash equilibria.
-- Examine equilibrium existence using optimisation and fixed-point arguments.
-- Investigate the effects of linear and nonlinear demand functions.
-- Analyse how the number of competing firms influences market outcomes.
-- Compare quantity competition (Cournot) with price competition (Bertrand).
+- Examine how a business determines its production level and selling price to maximise profit.
+- Investigate how competition between businesses influences production, prices, and profits.
+- Analyse how the number of competing businesses affects market outcomes.
+- Compare markets where businesses compete by choosing how much to produce with markets where they compete by setting prices.
+- Study how different forms of customer demand influence business decisions and market outcomes.
 
-## Mathematical Framework
+## The Market Structures Studied
 
-### 1. Monopoly
+### 1. Monopoly: A Market with One Supplier
 
-Consider a monopolist facing linear inverse demand:
+A monopoly exists when a single business supplies a particular product or service and faces no direct competition from other suppliers in that market.
 
-$$
-P(Q)=a-bQ,\qquad a>c,\quad b>0
-$$
+The business must decide how much to produce, knowing that producing more may require lowering its selling price to attract customers.
 
-where \(c\) is constant marginal cost.
+The research examines how a monopolist chooses its production level and selling price to maximise profit, given the relationship between price and customer demand.
 
-The profit-maximisation problem is:
+**Main idea:** A monopolist balances the price it can charge against the quantity customers are willing to buy.
 
-$$
-\max_{Q\geq 0}\ \pi(Q)=(a-bQ-c)Q
-$$
+### 2. Cournot Competition: Businesses Compete Through Production
 
-The first-order condition is:
+Cournot competition describes a market in which several businesses sell the same product and compete by deciding how much each will produce.
 
-$$
-\frac{d\pi}{dQ}=a-c-2bQ=0
-$$
+Each business makes its production decision while considering the quantities produced by its competitors. If competing businesses increase their production, the total supply in the market increases, which can put downward pressure on prices.
 
-The second-order condition is:
+The study examines how businesses reach a stable production outcome in which no individual business can improve its profit simply by changing its own production level while the competitors maintain theirs.
 
-$$
-\frac{d^{2}\pi}{dQ^{2}}=-2b<0
-$$
+**Main idea:** Businesses compete by choosing production quantities. As the number of competing firms increases, total market production rises and the equilibrium price falls.
 
-The resulting monopoly equilibrium is:
+### 3. Bertrand Competition: Businesses Compete Through Pricing
 
-$$
-Q_{M}^{\ast}=\frac{a-c}{2b}
-$$
+Bertrand competition examines a different situation. Instead of choosing production quantities, businesses compete by setting the prices at which they sell their products.
 
-$$
-P_{M}^{\ast}=\frac{a+c}{2}
-$$
+When products are identical and customers can easily switch between suppliers, a business has an incentive to offer a lower price than its competitor to attract more customers.
 
-$$
-\pi_{M}^{\ast}=\frac{(a-c)^{2}}{4b}
-$$
+Under the standard assumptions of the Bertrand model, with identical production costs and no capacity constraints, competition drives the equilibrium price down to the marginal cost of production.
 
-### 2. Cournot Competition
+**Main idea:** When businesses compete directly through prices, competition can produce much lower prices than when they compete through production quantities.
 
-Consider \(n\) firms producing a homogeneous product, with total market output:
+## Comparing the Three Market Structures
 
-$$
-Q=\sum_{i=1}^{n}q_{i}
-$$
+The research compares the outcomes under the three market structures to understand how the nature of competition affects businesses and consumers.
 
-Under linear inverse demand and identical constant marginal costs:
+| Market structure | How businesses compete | Main outcome |
+|---|---|---|
+| Monopoly | No direct competitor | The business controls market supply and chooses output to maximise profit. |
+| Cournot | By choosing production quantities | More competing firms generally increase total production and reduce prices. |
+| Bertrand | By setting selling prices | Under standard assumptions, competition drives prices towards production cost. |
 
-$$
-P(Q)=a-bQ
-$$
+For the linear demand model examined in the research, the results establish the following relationship when comparing the standard models:
 
-where \(a>c\), \(b>0\), and \(c\) represents constant marginal cost.
+- Monopoly produces the highest equilibrium price.
+- Cournot competition produces a lower equilibrium price than monopoly.
+- Bertrand competition produces a price equal to marginal cost.
+- Total market production increases as competition becomes more intense.
 
-**Profit Function**
+## Mathematical Approach
 
-Firm \(i\)'s profit function is:
+The study uses mathematical optimisation and economic modelling to determine the decisions businesses make under each market structure.
 
-$$
-\pi_{i}=(P(Q)-c)q_{i}
-$$
+The main techniques include:
 
-Substituting the inverse demand function:
+- **Profit maximisation:** Determining the production level or price that gives a business its highest possible profit.
+- **First- and second-order conditions:** Identifying optimal decisions and checking whether they maximise profit.
+- **Best-response functions:** Describing how a business should adjust its decision in response to the decisions of its competitors.
+- **Nash equilibrium:** Identifying a situation in which no business has an incentive to change its decision independently.
+- **Fixed-point arguments:** Using mathematical methods to investigate the existence of stable outcomes.
+- **Comparative statics:** Examining how changes in market conditions, such as the number of competing firms, affect equilibrium outcomes.
 
-$$
-\pi_{i}=(a-bQ-c)q_{i}
-$$
+Both linear and nonlinear demand specifications are considered to investigate how the relationship between price and customer demand affects the results.
 
-**First-Order Condition**
+## Significance of the Research
 
-Differentiating with respect to firm \(i\)'s own output:
+Understanding how businesses compete is important for analysing market behaviour, pricing decisions, production strategies, and consumer welfare.
 
-$$
-\frac{\partial\pi_{i}}{\partial q_{i}}
-=
-a-c-2bq_{i}-b\sum_{j\neq i}q_{j}
-$$
+The research demonstrates how different forms of competition can lead to different market outcomes, even when businesses operate with similar production costs and sell similar products.
 
-Setting the first-order condition equal to zero:
+It also illustrates how mathematical modelling can be used to understand economic decisions and explain the relationship between market structure, competition, prices, and production.
 
-$$
-a-c-2bq_{i}-b\sum_{j\neq i}q_{j}=0
-$$
+## Repository Contents
 
-**Best-Response Function**
+This repository contains materials related to the research, including:
 
-Rearranging gives:
+- The MSc thesis.
+- Mathematical formulations and model analysis.
+- Supporting computational work, where applicable.
 
-$$
-BR_{i}(q_{-i})=
-\max\left(0,\frac{a-c-b\sum_{j\neq i}q_{j}}{2b}\right)
-$$
+## Research Information
 
-where \(q_{-i}\) represents the output choices of all firms other than firm \(i\).
-
-**Symmetric Nash Equilibrium**
-
-For a symmetric
+**Research title:** Mathematical Modelling of Monopoly and Oligopoly Strategies  
+**Degree:** MSc Applied Mathematics  
+**Institution:** University of Debrecen  
+**Research area:** Mathematical Economics, Optimisation, and Game Theory  
+**Supervisor:** Dr Zoltán Borosm
