@@ -38,9 +38,9 @@ Where:
 - $P$ represents the selling price.
 - $Q$ represents the total quantity produced and sold.
 - $a$ represents the demand intercept, or the price at which demand would fall to zero.
-- $b$ measures how strongly the price responds to changes in quantity.
+- $b>0$ measures how strongly the price responds to changes in quantity.
 
-The models also assume a constant marginal production cost, represented by $c$. This is the additional cost of producing one more unit of the product.
+The models also assume a constant marginal production cost, represented by $c$, where $a>c$. This is the additional cost of producing one more unit of the product.
 
 ### 3.1 Monopoly: A Market with One Supplier
 
@@ -57,13 +57,13 @@ The business therefore needs to balance the selling price, production costs, and
 Profit is the difference between the revenue earned from sales and the cost of production.
 
 $$
-\pi(Q)=P(Q)Q-cQ
+\pi(Q)=P(Q)\,Q-cQ
 $$
 
 Using the linear demand function:
 
 $$
-\pi(Q)=(a-bQ-c)Q
+\pi(Q)=(a-bQ-c)\,Q
 $$
 
 The model determines the production quantity that gives the business the highest possible profit.
@@ -71,19 +71,19 @@ The model determines the production quantity that gives the business the highest
 **Optimal production quantity**
 
 $$
-Q_M^*=\frac{a-c}{2b}
+Q_M^{\ast}=\frac{a-c}{2b}
 $$
 
 **Optimal selling price**
 
 $$
-P_M^*=\frac{a+c}{2}
+P_M^{\ast}=\frac{a+c}{2}
 $$
 
 **Maximum profit**
 
 $$
-\pi_M^*=\frac{(a-c)^2}{4b}
+\pi_M^{\ast}=\frac{(a-c)^2}{4b}
 $$
 
 **Interpretation**
@@ -109,7 +109,7 @@ Suppose there are $n$ competing businesses, each with the same marginal producti
 The profit of an individual business depends on its own production and the total production of all businesses.
 
 $$
-\pi_i=(P-c)q_i
+\pi_i=(P-c)\,q_i
 $$
 
 Where:
@@ -124,7 +124,7 @@ Where:
 Under the standard linear-demand model, the equilibrium quantity produced by each business is:
 
 $$
-q^*=\frac{a-c}{b(n+1)}
+q^{\ast}=\frac{a-c}{b(n+1)}
 $$
 
 **Total market production**
@@ -132,7 +132,7 @@ $$
 Since there are $n$ businesses, total production is:
 
 $$
-Q_C^*=\frac{n(a-c)}{b(n+1)}
+Q_C^{\ast}=\frac{n(a-c)}{b(n+1)}
 $$
 
 **Equilibrium market price**
@@ -140,7 +140,7 @@ $$
 The resulting market price is:
 
 $$
-P_C^*=\frac{a+nc}{n+1}
+P_C^{\ast}=\frac{a+nc}{n+1}
 $$
 
 **Interpretation**
@@ -164,7 +164,13 @@ Under the standard Bertrand model, where products are identical, production cost
 **Equilibrium price**
 
 $$
-P_B^*=c
+P_B^{\ast}=c
+$$
+
+**Total market production**
+
+$$
+Q_B^{\ast}=\frac{a-c}{b}
 $$
 
 **Interpretation**
@@ -185,10 +191,10 @@ The three models demonstrate how the way businesses compete influences market pr
 | Cournot competition | Businesses independently choose production quantities. | Greater competition generally increases total production and reduces prices. |
 | Bertrand competition | Businesses independently set selling prices. | Under standard assumptions, competition drives prices towards marginal cost. |
 
-For the standard linear-demand models, the equilibrium prices satisfy:
+For the standard linear-demand models with a finite number of firms $n \geq 2$, the equilibrium prices satisfy:
 
 $$
-P_B^*<P_C^*<P_M^*
+P_B^{\ast} < P_C^{\ast} < P_M^{\ast}
 $$
 
 This means that the monopoly market produces the highest price, followed by Cournot competition, while Bertrand competition produces the lowest price.
@@ -196,7 +202,7 @@ This means that the monopoly market produces the highest price, followed by Cour
 The total production quantities follow the opposite relationship:
 
 $$
-Q_B^*>Q_C^*>Q_M^*
+Q_B^{\ast} > Q_C^{\ast} > Q_M^{\ast}
 $$
 
 These results demonstrate that the form of competition matters. Markets in which businesses compete through prices can produce different outcomes from markets in which they compete through production quantities.
