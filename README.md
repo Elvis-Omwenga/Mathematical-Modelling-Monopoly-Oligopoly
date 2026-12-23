@@ -1,107 +1,185 @@
 # Mathematical Modelling of Monopoly and Oligopoly Strategies
 
-## Project Overview
+## 1. Project Overview
 
-This research examines how businesses make decisions about the prices they charge and the quantities of products they produce when operating under different market conditions.
+How do businesses decide what price to charge and how much to produce? Does a company behave differently when it has no competitors compared to when it competes with several other businesses?
 
-In some markets, a single company controls the supply of a product. In others, several companies compete for customers. The number of businesses in a market and the decisions they make can influence product prices, production levels, and company profits.
+This research uses mathematical modelling to investigate these questions. It examines how different market structures influence business decisions, production levels, selling prices, and profits.
 
-This study uses mathematical models to investigate these differences. It focuses on three market structures: monopoly, Cournot competition, and Bertrand competition.
+The study focuses on three market structures:
 
-## Research Objectives
+- **Monopoly:** A market with one supplier.
+- **Cournot competition:** Businesses compete by choosing how much to produce.
+- **Bertrand competition:** Businesses compete by setting their selling prices.
 
-The main objectives of this research are to:
+The objective is to understand how competition changes the decisions businesses make and the outcomes experienced by consumers.
 
-- Examine how a business determines its production level and selling price to maximise profit.
-- Investigate how competition between businesses influences production, prices, and profits.
-- Analyse how the number of competing businesses affects market outcomes.
-- Compare markets where businesses compete by choosing how much to produce with markets where they compete by setting prices.
-- Study how different forms of customer demand influence business decisions and market outcomes.
+## 2. Research Objectives
 
-## The Market Structures Studied
+- Examine how businesses determine production levels and prices to maximise profits.
+- Analyse how competition influences business decisions.
+- Investigate how the number of competing firms affects market prices and production.
+- Compare competition based on production quantities with competition based on prices.
+- Examine how different demand patterns influence market outcomes.
 
-### 1. Monopoly: A Market with One Supplier
+## 3. The Mathematical Models
 
-A monopoly exists when a single business supplies a particular product or service and faces no direct competition from other suppliers in that market.
+To illustrate the models, consider a market where customers generally buy less of a product when its price increases.
 
-The business must decide how much to produce, knowing that producing more may require lowering its selling price to attract customers.
+A simple representation of this relationship is:
 
-The research examines how a monopolist chooses its production level and selling price to maximise profit, given the relationship between price and customer demand.
+\[
+P = a-bQ
+\]
 
-**Main idea:** A monopolist balances the price it can charge against the quantity customers are willing to buy.
+Where:
 
-### 2. Cournot Competition: Businesses Compete Through Production
+- \(P\) = selling price.
+- \(Q\) = total quantity demanded.
+- \(a\) = maximum price customers would be willing to pay when quantity is zero.
+- \(b\) = how strongly the price responds to changes in quantity.
 
-Cournot competition describes a market in which several businesses sell the same product and compete by deciding how much each will produce.
+Let \(c\) represent the cost of producing one additional unit of the product.
 
-Each business makes its production decision while considering the quantities produced by its competitors. If competing businesses increase their production, the total supply in the market increases, which can put downward pressure on prices.
+### 3.1 Monopoly: One Business Controls the Market
 
-The study examines how businesses reach a stable production outcome in which no individual business can improve its profit simply by changing its own production level while the competitors maintain theirs.
+A monopoly exists when a single business supplies a product without direct competition from other suppliers.
 
-**Main idea:** Businesses compete by choosing production quantities. As the number of competing firms increases, total market production rises and the equilibrium price falls.
+The business chooses how much to produce to maximise its profit.
 
-### 3. Bertrand Competition: Businesses Compete Through Pricing
+Profit is calculated as:
 
-Bertrand competition examines a different situation. Instead of choosing production quantities, businesses compete by setting the prices at which they sell their products.
+\[
+\text{Profit} = \text{Revenue} - \text{Cost}
+\]
 
-When products are identical and customers can easily switch between suppliers, a business has an incentive to offer a lower price than its competitor to attract more customers.
+For this simple model:
 
-Under the standard assumptions of the Bertrand model, with identical production costs and no capacity constraints, competition drives the equilibrium price down to the marginal cost of production.
+\[
+\pi = (P-c)Q
+\]
 
-**Main idea:** When businesses compete directly through prices, competition can produce much lower prices than when they compete through production quantities.
+The optimal production quantity is:
 
-## Comparing the Three Market Structures
+\[
+Q_M^*=\frac{a-c}{2b}
+\]
 
-The research compares the outcomes under the three market structures to understand how the nature of competition affects businesses and consumers.
+The corresponding selling price is:
 
-| Market structure | How businesses compete | Main outcome |
+\[
+P_M^*=\frac{a+c}{2}
+\]
+
+**What does this mean?**
+
+The monopolist considers both the price customers are willing to pay and the cost of production. It chooses a production level that gives it the highest possible profit.
+
+### 3.2 Cournot Competition: Businesses Compete Through Production
+
+In Cournot competition, several businesses sell the same product. Each business independently decides how much to produce while considering the production decisions of its competitors.
+
+Suppose there are \(n\) competing businesses with identical production costs.
+
+The production quantity of each business at equilibrium is:
+
+\[
+q^*=\frac{a-c}{b(n+1)}
+\]
+
+The total market production is:
+
+\[
+Q_C^*=\frac{n(a-c)}{b(n+1)}
+\]
+
+The equilibrium market price is:
+
+\[
+P_C^*=\frac{a+nc}{n+1}
+\]
+
+**What does this mean?**
+
+As more businesses enter the market, total production increases and the selling price decreases.
+
+No individual business can increase its profit simply by changing its production quantity while its competitors keep their quantities unchanged.
+
+### 3.3 Bertrand Competition: Businesses Compete Through Prices
+
+In Bertrand competition, businesses compete by setting prices rather than choosing production quantities.
+
+When two businesses sell identical products, customers can easily switch to the cheaper supplier. This creates an incentive for businesses to lower their prices to attract customers.
+
+Under the standard Bertrand assumptions, the equilibrium price is:
+
+\[
+P_B^*=c
+\]
+
+Where \(c\) is the cost of producing one additional unit.
+
+**What does this mean?**
+
+When businesses compete directly through prices, competition can push the selling price down to the cost of producing the product. Under these assumptions, businesses earn zero economic profit in equilibrium.
+
+## 4. Comparing the Three Market Structures
+
+The models produce different outcomes because businesses make decisions in different competitive environments.
+
+| Market structure | Equilibrium price | Interpretation |
 |---|---|---|
-| Monopoly | No direct competitor | The business controls market supply and chooses output to maximise profit. |
-| Cournot | By choosing production quantities | More competing firms generally increase total production and reduce prices. |
-| Bertrand | By setting selling prices | Under standard assumptions, competition drives prices towards production cost. |
+| Monopoly | \(\frac{a+c}{2}\) | The single supplier chooses a price to maximise profit. |
+| Cournot | \(\frac{a+nc}{n+1}\) | Competition through production reduces the market price. |
+| Bertrand | \(c\) | Price competition drives the price to marginal cost. |
 
-For the linear demand model examined in the research, the results establish the following relationship when comparing the standard models:
+For the standard linear-demand models, where \(a>c\) and there is more than one Cournot firm:
 
-- Monopoly produces the highest equilibrium price.
-- Cournot competition produces a lower equilibrium price than monopoly.
-- Bertrand competition produces a price equal to marginal cost.
-- Total market production increases as competition becomes more intense.
+\[
+P_B^* < P_C^* < P_M^*
+\]
 
-## Mathematical Approach
+This means that the monopoly price is highest, the Cournot price is lower, and the Bertrand price is lowest.
 
-The study uses mathematical optimisation and economic modelling to determine the decisions businesses make under each market structure.
+The corresponding production outcomes follow the opposite ordering:
 
-The main techniques include:
+\[
+Q_B^* > Q_C^* > Q_M^*
+\]
 
-- **Profit maximisation:** Determining the production level or price that gives a business its highest possible profit.
-- **First- and second-order conditions:** Identifying optimal decisions and checking whether they maximise profit.
-- **Best-response functions:** Describing how a business should adjust its decision in response to the decisions of its competitors.
-- **Nash equilibrium:** Identifying a situation in which no business has an incentive to change its decision independently.
-- **Fixed-point arguments:** Using mathematical methods to investigate the existence of stable outcomes.
-- **Comparative statics:** Examining how changes in market conditions, such as the number of competing firms, affect equilibrium outcomes.
+In other words, stronger competition generally results in greater total market production and lower prices.
 
-Both linear and nonlinear demand specifications are considered to investigate how the relationship between price and customer demand affects the results.
+## 5. Mathematical Methods
 
-## Significance of the Research
+The research applies several mathematical techniques to analyse business decisions and market outcomes:
 
-Understanding how businesses compete is important for analysing market behaviour, pricing decisions, production strategies, and consumer welfare.
+- **Optimisation:** Finding production quantities or prices that maximise profit.
+- **First- and second-order conditions:** Identifying optimal decisions and verifying profit maximisation.
+- **Best-response functions:** Determining how a business should respond to the decisions of competitors.
+- **Nash equilibrium:** Identifying outcomes where no business benefits from changing its decision independently.
+- **Fixed-point arguments:** Investigating the existence of equilibrium outcomes.
+- **Comparative statics:** Studying how changes in market conditions affect prices, production, and profits.
 
-The research demonstrates how different forms of competition can lead to different market outcomes, even when businesses operate with similar production costs and sell similar products.
+The study considers both linear and nonlinear demand specifications to investigate how different relationships between price and demand affect the results.
 
-It also illustrates how mathematical modelling can be used to understand economic decisions and explain the relationship between market structure, competition, prices, and production.
+## 6. Significance of the Research
 
-## Repository Contents
+The study demonstrates how mathematical modelling can explain the behaviour of businesses operating under different competitive conditions.
 
-This repository contains materials related to the research, including:
+It provides a mathematical comparison of monopoly, quantity-based competition, and price-based competition. The results help explain why market structure matters when analysing production decisions, pricing strategies, competition, and consumer welfare.
 
-- The MSc thesis.
+## 7. Repository Contents
+
+This repository contains materials related to the research:
+
+- MSc thesis.
 - Mathematical formulations and model analysis.
 - Supporting computational work, where applicable.
 
-## Research Information
+## 8. Research Information
 
-**Research title:** Mathematical Modelling of Monopoly and Oligopoly Strategies  
-**Degree:** MSc Applied Mathematics  
-**Institution:** University of Debrecen  
-**Research area:** Mathematical Economics, Optimisation, and Game Theory  
-**Supervisor:** Dr Zoltán Borosm
+- **Research title:** Mathematical Modelling of Monopoly and Oligopoly Strategies
+- **Degree:** MSc Applied Mathematics
+- **Institution:** University of Debrecen
+- **Research area:** Mathematical Economics, Optimisation, and Game Theory
+- **Supervisor:** Dr Zoltán Boros
